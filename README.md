@@ -2,6 +2,12 @@
 
 纯前端的聊天截图制作工具。聊天内容和上传素材保存在当前浏览器，不会上传到服务器。
 
+<p align="center">
+  <img src="e2e/__screenshots__/visual-regression.spec.ts/workspace-desktop.png" alt="聊天截图生成器 PC 工作台：左侧配置聊天，中间编辑消息，右侧实时预览" width="1200" />
+</p>
+
+<p align="center">在一个桌面工作台内完成聊天设置、消息编辑、实时预览和 PNG 导出。</p>
+
 ## 功能
 
 - 支持单聊、群聊、浅色与深色主题、自定义状态栏、输入栏和聊天背景。
